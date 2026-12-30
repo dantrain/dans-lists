@@ -45,6 +45,7 @@ yarn-error.log*
 /public/sw.js
 /public/workbox*
 
-# Ignoring Claude for now
-.claude
-CLAUDE.md
+# Claude
+.claude/*
+!.claude/skills/
+CLAUDE.local.md
