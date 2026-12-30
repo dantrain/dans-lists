@@ -16,6 +16,9 @@ const config = withPWA({
   // Turbopack config silences the "webpack config detected" warning
   // PWA plugin requires webpack, so builds use --webpack flag
   turbopack: {},
+  // Stop `next dev` from generating an AGENTS.md
+  agentRules: false,
+  experimental: { agentUpgrade: false },
 });
 
 export default config;
