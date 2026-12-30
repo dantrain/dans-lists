@@ -16,7 +16,6 @@
   },
   "dependencies": {
     "@auth/drizzle-adapter": "^1.11.3",
-    "@dnd-kit/dom": "^0.2.4",
     "@dnd-kit/helpers": "^0.2.4",
     "@dnd-kit/react": "^0.2.4",
     "@neondatabase/serverless": "^1.2.2",
