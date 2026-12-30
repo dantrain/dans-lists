@@ -1,6 +1,5 @@
 import { DrizzleAdapter } from "@auth/drizzle-adapter";
 import { type NextAuthConfig, type DefaultSession } from "next-auth";
-import { type Adapter } from "next-auth/adapters";
 import GoogleProvider from "next-auth/providers/google";
 import NextAuth from "next-auth";
 
@@ -54,7 +53,7 @@ export const authConfig: NextAuthConfig = {
     accountsTable: accounts,
     sessionsTable: sessions,
     verificationTokensTable: verificationTokens,
-  }) as Adapter,
+  }),
   providers: [
     GoogleProvider({
       clientId: env.GOOGLE_CLIENT_ID,
