@@ -69,9 +69,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" className={inter.variable}>
       <body
-        className={`sm:scrollbar-thin sm:scrollbar-track-violet-950
-          sm:scrollbar-thumb-violet-800 sm:scrollbar-thumb-rounded-full
-          bg-[#2e026d] font-sans text-white`}
+        className={`sm:scrollbar-thumb-rounded-full bg-[#2e026d] font-sans
+          text-white sm:scrollbar-thin sm:scrollbar-thumb-violet-800
+          sm:scrollbar-track-violet-950`}
       >
         <div
           className="fixed -z-50 h-screen w-screen bg-gradient-to-b
